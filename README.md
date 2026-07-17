@@ -131,12 +131,6 @@ Compare the results before and after hyperparameter tuning to observe improvemen
 
 ---
 
-## 🏁 Conclusion
-
-This project demonstrates how **Hyperparameter Tuning** can significantly improve the performance of a **Decision Tree Regressor**. By optimizing important parameters through **GridSearchCV** and Cross Validation, the model achieves better generalization, reduced overfitting, and more accurate house price predictions on unseen data.
-
----
-
 ## 💻 Technologies Used
 
 - Python
@@ -144,3 +138,10 @@ This project demonstrates how **Hyperparameter Tuning** can significantly improv
 - Pandas
 - Matplotlib
 - Scikit-Learn
+
+---
+
+## 🏁 Conclusion
+
+This project demonstrates how **Hyperparameter Tuning** can significantly improve the performance of a **Decision Tree Regressor**. By optimizing important parameters through **GridSearchCV** and Cross Validation, the model achieves better generalization, reduced overfitting, and more accurate house price predictions on unseen data.
+
